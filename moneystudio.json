@@ -1,0 +1,16 @@
+{
+  "client_id": "https://ucyildirim.github.io/moneystudio-oauth/moneystudio.json",
+  "client_name": "MoneyStudio",
+  "redirect_uris": [
+    "http://localhost/api/higgsfield/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid email offline_access"
+}
